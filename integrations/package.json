@@ -1,0 +1,15 @@
+{
+  "name": "dsh-lidsleep",
+  "version": "1.0.0",
+  "description": "Local macOS task activity bridge for LidSleep, with a DeepSeek Harness adapter",
+  "type": "module",
+  "main": "./deepseek.mjs",
+  "exports": {
+    ".": "./deepseek.mjs",
+    "./bridge": "./bridge.mjs",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": ["install-deepseek.py", "agent-activity.py", "bridge.mjs", "deepseek.mjs", "cordis.patch.yml", "README.md"],
+  "dsh": {"manifestVersion": 1, "bundle": {"patch": "./cordis.patch.yml", "platforms": ["darwin"]}}
+}
